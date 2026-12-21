@@ -218,10 +218,6 @@
         "rank": "possible",
         "at": "2026-09-21T09:35:33.084Z"
       },
-      "hoi-an::hoi-an-memories-show": {
-        "rank": "must",
-        "at": "2026-12-21T03:10:02.688Z"
-      },
       "hoi-an::vinwonders-nam-hoi-an": {
         "rank": "must",
         "at": "2026-09-21T09:35:46.305Z"
@@ -542,5 +538,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-21T03:10:02.688Z"
+  "updatedAt": "2026-12-21T03:10:06.293Z"
 }
