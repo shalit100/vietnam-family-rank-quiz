@@ -365,10 +365,6 @@
       "phu-quoc::airport-shuttle-new-world": {
         "rank": "pass",
         "at": "2026-09-21T09:41:40.015Z"
-      },
-      "hoi-an::hoi-an-memories-show": {
-        "rank": "must",
-        "at": "2026-12-21T03:10:09.042Z"
       }
     },
     "keren": {
@@ -542,5 +538,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-21T03:10:09.042Z"
+  "updatedAt": "2026-12-21T03:10:10.290Z"
 }
